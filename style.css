@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ccc;
+    flex-wrap: wrap;
+}
+
+.toolbar button {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1.2em;
+    transition: background-color 0.3s;
+}
+
+.toolbar button:hover, .toolbar button.active {
+    background-color: #e0e0e0;
+}
+
+.toolbar input[type="color"] {
+    margin: 5px;
+    cursor: pointer;
+}
+
+.toolbar input[type="range"] {
+    margin: 5px;
+    cursor: pointer;
+}
+
+#canvas {
+    display: block;
+    background-color: #fff;
+}

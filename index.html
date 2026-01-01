@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excalidraw Lite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toolbar">
+        <button id="pencil" title="Pencil">✏️</button>
+        <button id="line" title="Line">➖</button>
+        <button id="rectangle" title="Rectangle">⬜</button>
+        <button id="circle" title="Circle">⚪</button>
+        <button id="eraser" title="Eraser">🧼</button>
+        <button id="select" title="Select/Move">👆</button>
+        <input type="color" id="color-picker" title="Color Picker">
+        <input type="range" id="stroke-width" min="1" max="20" value="2" title="Stroke Width">
+        <button id="undo" title="Undo">↩️</button>
+        <button id="redo" title="Redo">↪️</button>
+        <button id="clear" title="Clear Canvas">🗑️</button>
+        <button id="export" title="Export as PNG">💾</button>
+    </div>
+    <canvas id="canvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
